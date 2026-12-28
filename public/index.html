@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#090d18">
+  <title>NOVA AI — Create beyond limits</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <div class="shell">
+    <aside class="sidebar">
+      <a class="brand" href="#"><span class="brand-mark">✦</span><span>NOVA <b>AI</b></span></a>
+      <div class="side-label" data-i18n="workspace">WORKSPACE</div>
+      <button class="nav active" data-page="studio">◈ <span data-i18n="studio">AI Studio</span></button>
+      <button class="nav" data-page="history">▤ <span data-i18n="history">My creations</span></button>
+      <button class="nav" data-page="plans">◇ <span data-i18n="plans">Plans & credits</span></button>
+      <div class="side-bottom">
+        <div class="credit-card"><div class="credit-top"><span data-i18n="yourCredits">Your credits</span><b id="creditCount">—</b></div><div class="meter"><i id="creditMeter"></i></div><small data-i18n="creditHint">Credits are used for image generation.</small></div>
+        <button class="nav" id="settingsBtn">⚙ <span data-i18n="settings">Settings</span></button>
+        <div id="accountArea"></div>
+      </div>
+    </aside>
+    <main class="main">
+      <header class="topbar"><div><span class="eyebrow" data-i18n="creativeSpace">YOUR CREATIVE SPACE</span><h1 id="pageTitle" data-i18n="studioTitle">AI Image Studio</h1></div>
+        <div class="top-actions"><button class="lang-btn" id="langBtn">العربية</button><button class="avatar" id="authBtn">↗</button></div>
+      </header>
+      <section id="studioPage" class="page">
+        <div class="hero"><div class="hero-copy"><span class="pill">✦ AI POWERED CREATION</span><h2 data-i18n="heroTitle">Imagine it.<br><em>Make it real.</em></h2><p data-i18n="heroText">Turn your ideas into images with a simple text prompt.</p></div><div class="orb orb-one"></div><div class="orb orb-two"></div><div class="spark">✧</div></div>
+        <div class="section-head"><div><h3 data-i18n="createTitle">Create something new</h3><p data-i18n="createSub">Describe the image you want to bring to life.</p></div><span class="small-tag">IMAGE GENERATOR</span></div>
+        <div class="creator panel">
+          <label for="prompt" data-i18n="promptLabel">YOUR PROMPT</label>
+          <textarea id="prompt" maxlength="1000" placeholder="A cinematic view of a futuristic city at sunset, soft golden light..." data-placeholder="promptPlaceholder"></textarea>
+          <div class="prompt-foot"><span id="charCount">0 / 1000</span><button class="text-btn" id="sampleBtn" data-i18n="surprise">✧ Try an idea</button></div>
+          <div class="creator-bottom"><div class="generation-info"><span class="dot"></span><span data-i18n="cost">1 credit per generation</span></div><button class="primary-btn" id="generateBtn"><span>✦</span> <span data-i18n="generate">Generate image</span></button></div>
+          <div id="notice" class="notice hidden"></div>
+        </div>
+        <div id="resultArea" class="result-area hidden"></div>
+        <div class="section-head examples-head"><div><h3 data-i18n="inspiration">Need inspiration?</h3><p data-i18n="inspirationSub">Start with one of these ideas.</p></div></div>
+        <div class="examples">
+          <button class="example" data-prompt="A peaceful Japanese garden in spring, cherry blossoms, cinematic photography"><span>🌸</span><b>Spring garden</b><small>Nature · Photography</small></button>
+          <button class="example" data-prompt="A friendly tiny robot exploring a colorful alien planet, 3D illustration"><span>🤖</span><b>Little explorer</b><small>3D · Illustration</small></button>
+          <button class="example" data-prompt="A dreamy floating library above the clouds, magical atmosphere, concept art"><span>☁️</span><b>Sky library</b><small>Fantasy · Concept art</small></button>
+        </div>
+      </section>
+      <section id="historyPage" class="page hidden"><div class="section-head"><div><h3 data-i18n="historyTitle">Your creations</h3><p data-i18n="historySub">Images you have generated.</p></div></div><div id="historyGrid" class="history-grid"></div></section>
+      <section id="plansPage" class="page hidden"><div class="section-head"><div><h3 data-i18n="plansTitle">Plans & credits</h3><p data-i18n="plansSub">Choose how you want to create.</p></div></div><div class="plans-grid"><article class="plan panel"><span class="plan-tag">START HERE</span><h3>Free</h3><div class="price">$0 <small>/ forever</small></div><ul><li>5 starter credits</li><li>AI image studio</li><li>Creation history</li></ul><button class="secondary-btn" disabled>Current starter plan</button></article><article class="plan panel featured"><span class="plan-tag">COMING SOON</span><h3>Premium</h3><div class="price">— <small>/ month</small></div><ul><li>More monthly credits</li><li>Priority generation</li><li>More creative options</li></ul><button class="primary-btn" disabled>Premium not configured</button></article></div><div class="panel info-panel"><b>Rewarded ads</b><p>Optional bonus credits can be enabled after a supported ad provider is connected and its reward callback is verified on the server. This starter project does not pretend to show ads or grant rewards.</p></div></section>
+      <footer><span>© 2026 NOVA AI</span><span data-i18n="footer">Made for curious minds.</span></footer>
+    </main>
+  </div>
+  <div class="modal hidden" id="authModal"><div class="modal-card"><button class="close" id="closeModal">×</button><div class="brand modal-brand"><span class="brand-mark">✦</span><span>NOVA <b>AI</b></span></div><h2 id="authTitle">Welcome back</h2><p id="authDesc">Sign in to save your creations.</p><form id="authForm"><label>Email</label><input id="email" type="email" autocomplete="email" required placeholder="you@example.com"><label>Password</label><input id="password" type="password" minlength="8" autocomplete="current-password" required placeholder="At least 8 characters"><button class="primary-btn full" id="authSubmit">Sign in</button></form><p class="switch-auth"><span id="switchText">New to NOVA AI?</span> <button id="switchMode">Create account</button></p><div id="authError" class="notice hidden"></div></div></div>
+  <script src="/app.js"></script>
+</body></html>
